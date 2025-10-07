@@ -7,7 +7,7 @@ Diseñada para ofrecer accesos directos, herramientas y recursos útiles para la
 
 ## 🚀 Enlace principal
 
-👉 **[https://vrym.netlify.app](https://vrym.netlify.app)**
+👉 **[https://ivyz3r.github.io/](https://ivyz3r.github.io/)**
 
 ---
 
